@@ -1,0 +1,2 @@
+1|razeen fatima|18|Female|12345678912|12345-6789012-3|qw@gmail.com|pending|1|123|qwe|qwe|we|qa|qw|12|2|12|2025
+2|razeen fatima|18|female|12345678912|12345-6789012-3|qw@gmail.com|verified|0|12|q|e|w|s|d|12|3|2|2000
